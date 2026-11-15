@@ -141,6 +141,12 @@
   dr: HajnalRemaster
 - dt: 2026-11-11
   dr: MisalignedVertex
+- dt: 2026-11-15
+  dr: Dmitri
+  base:
+    fr: 75245
+    nm: SpiritFeather
+    src: "https://www1.flightrising.com/forums/cc/3309299"
 
 # /NOTMINE
 - dt: 2016-03-10
