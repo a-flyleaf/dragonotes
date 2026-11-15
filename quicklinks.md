@@ -162,7 +162,7 @@ gray = hibernating; ! = date obtained not noted
 		<tr><td>09</td><td>29</td><td>AlienCataclysm</td></tr>
 		<tr><td>11</td><td>17</td><td>ArchibaldXI</td></tr>
 	</tbody><tbody>
-		<tr><td rowspan="11">2026</td><td rowspan="3">04</td><td>17</td><td>SwampsandRequiem, <s>BygoneLapidarist</s></td></tr>
+		<tr><td rowspan="12">2026</td><td rowspan="3">04</td><td>17</td><td>SwampsandRequiem, <s>BygoneLapidarist</s></td></tr>
 		<tr><td>23</td><td><a href="https://www1.flightrising.com/dragon/109339525">[Anais x Radijacija]</a></td></tr>
 		<tr><td>24</td><td>Technoink</td></tr>
 		<tr><td>05</td><td>21</td><td>Zmaj</td></tr>
@@ -173,6 +173,7 @@ gray = hibernating; ! = date obtained not noted
 		<tr><td rowspan="3">10</td><td>03</td><td>Fiver</td></tr>
 		<tr><td>04</td><td><s>Brightbreeze</s></td></tr>
 		<tr><td>10</td><td>[unnamed purble-orange G1]</td></tr>
+		<tr><td>11</td><td>14</td><td>[Apollo]</td></tr>
 	</tbody>
 </table>
 
